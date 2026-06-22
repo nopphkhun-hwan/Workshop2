@@ -1,0 +1,60 @@
+body{
+    background-color: rgb(220, 183, 255);
+}
+.link{
+    color: black;
+}
+h2{
+    color: yellow;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  border: 1px solid #dddddd;
+  padding: 8px;
+  text-align: left;
+}
+th {
+  background-color: #000000;
+  color: white;
+}
+tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+tr:hover {
+  background-color: #ddd;
+}
+#Contact{
+    background-color: rgb(146, 75, 187);
+}
+#text{
+    width: 20%;
+    padding: 5px;
+}
+#email{
+    width: 20%;
+    padding: 5px;
+}
+#tel{
+    width: 20%;
+    padding: 5px;
+}
+#Subject{
+    width: 8%;
+    padding: 15px;
+}
+#Message{
+    width: 20%;
+    padding: 30px;
+}
+button{
+    border: 8px;
+    font-size: 20px;
+    color: rgb(0, 0, 0);
+    background-color: rgb(255, 157, 0);
+}
+#Footer{
+    text-align: center;
+}
